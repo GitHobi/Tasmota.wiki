@@ -15,7 +15,7 @@ The integration in FHEM however had always one issue: The CUL does not give a fe
 As I found the work of [he-so](https://github.com/he-so) I decided to adapt this solution, as this way no FHEM is needed any more + the chance to mess up the rolling codes is much smaller
 
 **Attention**
-I do currently not plan to merge back my chances to Tasmota. This is mainly because I'm not familiar enough with the Tasmota code base to implement it in the correct way. I'm pretty sure my work is "horrible" for reals Tasmota developers. 
+I do currently not plan to merge back my chances to Tasmota. This is mainly because I'm not familiar enough with the Tasmota code base to implement it in the correct way. I'm pretty sure my work is "horrible" for real Tasmota developers. 
 
 ## Features
 
