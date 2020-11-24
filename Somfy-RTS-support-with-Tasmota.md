@@ -1,10 +1,3 @@
-You can operate the shutters with these commands:
-
-Command        | Parameters
----------------|-------------------------------------------------------
-SomfyProg<x>   | `1..n` (default=1). <br>Send a "prog" command to the shutter, needed to register your virtual remote with the shutter
-
-
 The intention of this fork was to provide support for Somfy RTS shutters, using a CC1101 serial transmitter.
 This fork is based on the work of 
 
@@ -51,6 +44,19 @@ The whole wiring for a WeMo Mini should look as described [here](https://github.
 ## Attention
 
 I had issues to have Tasmota to store the needed Somfy RTS settings. I'm pretty sure that my setup will mess up the settings structure of Tasmota. So do not expect that your settings will survive if you apply this code! You'll need to re-configure your device.
+
+## Operating the shutters
+
+You can operate the shutters with these commands:
+
+Command        | Parameters
+---------------|-------------------------------------------------------
+SomfySet\<x> \<addr> \<code>   | `1..n` (default=1). <br>Sets the parameters for the shutter.<br>\<addr> is the address / identifier for the shutter (24bit), <br>\<code> is the rolling code (16 bit). If you want to connect a new shutter, you can choose arbitrary values.<br>Both values can be given in as integer or hex.<br>Example:<br>*SomfySet 0x200812 0x4711<br>SomfySet1 123455 0*
+SomfyProg\<x>   | `1..n` (default=1). <br>Send a "prog" command to the shutter,<bR>needed to register your virtual remote with the shutter
+SomfyUp\<x>   | `1..n` (default=1). <br>Move the shutter upwards
+SomfyDow\n<x>   | `1..n` (default=1). <br>Move the shutter downwards
+SomfyStop\<x>   | `1..n` (default=1). <br>Stop the movement of the shutter.<br>If the shutter is not moving the shutter will be sent to the "my-pos" position.
+SomfyValues\<x>   | `1..n` (default=1). <br>Outputs the values for <Address> and <RollingCode><br>Useful if you need to restore the settings.
 
 ## Using rules to control shutters
 
