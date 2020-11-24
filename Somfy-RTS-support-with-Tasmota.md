@@ -12,7 +12,7 @@ I'm having Home Assistant running and wanted to control my shutters. I had this 
 
 The integration in FHEM however had always one issue: The CUL does not give a feedback if the command was actually sent, or not. If the command was not sent, FHEM incremented the rolling code of the shutter - which finally cases the shutter to not work any more. This happened about once all 3-4 weeks - fixing this was annoying. 
 
-As I found the work of [he-so](https://github.com/he-so) I decided to adapt this solution, as his way no FHEM is needed any more + the chance to mess up the rolling codes is much smaller
+As I found the work of [he-so](https://github.com/he-so) I decided to adapt this solution, as this way no FHEM is needed any more + the chance to mess up the rolling codes is much smaller
 
 **Attention**
 I do currently not plan to merge back my chances to Tasmota. This is mainly because I'm not familiar enough with the Tasmota code base to implement it in the correct way. I'm pretty sure my work is "horrible" for reals Tasmota developers. 
