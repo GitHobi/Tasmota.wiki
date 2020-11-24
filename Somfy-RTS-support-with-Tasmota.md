@@ -1,3 +1,10 @@
+You can operate the shutters with these commands:
+
+Command        | Parameters
+---------------|-------------------------------------------------------
+SomfyProg<x>   | `1..n` (default=1). <br>Send a "prog" command to the shutter, needed to register your virtual remote with the shutter
+
+
 The intention of this fork was to provide support for Somfy RTS shutters, using a CC1101 serial transmitter.
 This fork is based on the work of 
 
