@@ -61,7 +61,24 @@ SomfyValues\<x>   | `1..n` (default=1). <br>Outputs the values for <Address> and
 ## Configuring Tasmota
 
 In my setup I have two blinds.
-For that reason I need to assign relais-1 ... relais-4 to any open GPIO. In my setup I'm using D3, D4, D8, D0
+For that reason I need to assign relais-1 ... relais-4 to any open GPIO. In my setup I'm using D0, D2, D3, D4.
+(Please notice: I'm using a CC1101 ... so D5, D6, D7, D8, D1 are occupied!)
+
+Then we need to enable Shutter support: `SetOption80 1`
+
+Now tell Tasmota, that we have two shutters:
+`ShutterRelay1 1`
+`ShutterRelay2 1`
+
+We need to configure the buttons
+`Backlog ShutterButton1 1 up 0; ShutterButton1 2 down 0; ShutterButton2 3 up 0; ShutterButton2 4 down 0`
+
+Finally we need to tell Tasmota how long it takes to close / open a Shutter:
+`ShutterCloseDuration1 23 `
+`ShutterCloseDuration2 23 `
+`ShutterOpenDuration1 23`
+`ShutterOpenDuration2 23`
+
 
 ## Using rules to control blinds
 
