@@ -68,7 +68,8 @@ Then we need to enable Shutter support: `SetOption80 1`
 
 Now tell Tasmota, that we have two shutters:
 `ShutterRelay1 1`
-`ShutterRelay2 1`
+`ShutterRelay2 3`
+This means that shutter 1 is controlled by relais 1 (and 2) - and shutter 2 is controlled by relais 3 (and 4)
 
 We need to configure the buttons
 `Backlog ShutterButton1 1 up 0; ShutterButton1 2 down 0; ShutterButton2 3 up 0; ShutterButton2 4 down 0`
