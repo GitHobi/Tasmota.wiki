@@ -58,6 +58,11 @@ SomfyDow\n<x>   | `1..n` (default=1). <br>Move the blind downwards
 SomfyStop\<x>   | `1..n` (default=1). <br>Stop the movement of the blind.<br>If the blind is not moving the blind will be sent to the "my-pos" position.
 SomfyValues\<x>   | `1..n` (default=1). <br>Outputs the values for <Address> and <RollingCode><br>Useful if you need to restore the settings.
 
+## Configuring Tasmota
+
+In my setup I have two blinds.
+For that reason I need to assign relais-1 ... relais-4 to any open GPIO. In my setup I'm using D3, D4, D8, D0
+
 ## Using rules to control blinds
 
 How to enable the general blind support is pretty good explained at ["Blinds and Shutters"](https://tasmota.github.io/docs/Blinds-and-Shutters/). To have the blinds use your "virtual" Somfy RTS remote, you need to use rules like this:
