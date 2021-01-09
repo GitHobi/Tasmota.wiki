@@ -37,7 +37,7 @@ In "tasmota.h" there is a setting to define how many virtual Somfy RTS remotes y
 
 You can increase the value as needed. Each remote takes about 6 bytes for "settings" - so be aware that you might run out of flash memory for the settings. If you want to control the blinds with Tasmota, more than 4 makes no sense, as this is the upper limit of the hardware (ESP8266).
 
-Communication with the CC1101 is (currently) done using the [ELECHOUSE CC1101 library](https://github.com/LSatan/SmartRC-CC1101-Driver-Lib). This mainly means that you need to have the full SPI connected to your CC1101. The needed pins cannot be used for other things (like blind relais!). In addition you need to configure the PIN for GDO0. 
+Communication with the CC1101 is (currently) done using the [ELECHOUSE CC1101 library](https://github.com/LSatan/SmartRC-CC1101-Driver-Lib). This mainly means that you need to have the full SPI connected to your CC1101. The needed pins cannot be used for other things (like blind relais!). In addition you need to configure the PIN for GDO0 (in my setup I'm using D1). 
 
 The whole wiring for a WeMo Mini should look as described [here](https://github.com/LSatan/SmartRC-CC1101-Driver-Lib)
 
