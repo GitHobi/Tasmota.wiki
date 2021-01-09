@@ -65,6 +65,7 @@ For that reason I need to assign relais-1 ... relais-4 to any open GPIO. In my s
 (Please notice: I'm using a CC1101 ... so D5, D6, D7, D8, D1 are occupied!)
 
 In the end things look like this:
+
 ![Tasmota Configuration](https://user-images.githubusercontent.com/7893927/104088251-aea2a000-5265-11eb-8da0-210e41d53e28.png)
 
 Then we need to enable Shutter support: `SetOption80 1`
