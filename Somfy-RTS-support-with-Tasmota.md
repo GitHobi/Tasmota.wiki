@@ -54,7 +54,7 @@ Command        | Parameters
 SomfySet\<x> \<addr> \<code>   | `1..n` (default=1). <br>Sets the parameters for the blind.<br>\<addr> is the address / identifier for the blind (24bit), <br>\<code> is the rolling code (16 bit). If you want to connect a new blind, you can choose arbitrary values.<br>Both values can be given in as integer or hex.<br>Example:<br>*SomfySet 0x200812 0x4711<br>SomfySet1 123455 0*
 SomfyProg\<x>   | `1..n` (default=1). <br>Send a "prog" command to the blind,<bR>needed to register your virtual remote with the blind
 SomfyUp\<x>   | `1..n` (default=1). <br>Move the blind upwards
-SomfyDow\n<x>   | `1..n` (default=1). <br>Move the blind downwards
+SomfyDown\<x>   | `1..n` (default=1). <br>Move the blind downwards
 SomfyStop\<x>   | `1..n` (default=1). <br>Stop the movement of the blind.<br>If the blind is not moving the blind will be sent to the "my-pos" position.
 SomfyValues\<x>   | `1..n` (default=1). <br>Outputs the values for <Address> and <RollingCode><br>Useful if you need to restore the settings.
 
